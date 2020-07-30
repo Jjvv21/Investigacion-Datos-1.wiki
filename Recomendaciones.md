@@ -1,0 +1,1 @@
+Cuando se quiera realizar alguna suscripción a un servicio de computación en la nube es muy importante tener en cuenta cuanto se requiere con respecto a las necesidades que se tengan en un momento dado, esto es muy importante cuando se trata de contratos grandes si nos referimos a grandes empresas que requieran una gran capacidad de computacional.
