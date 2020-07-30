@@ -1,6 +1,9 @@
 La terminología referida a la computación en la nube en su trasfondo más allá de un concepto monolítico, representa una arquitectura donde se conjugan las tecnologías:
+#
 i)	Software como servicio (SaaS: Software as a Service)
+#
 ii)	Plataforma como servicio (PaaS: Plataform as a Service) 
+#
 iii)	Infraestructura como servicio (IaaS: Infraestructure as a service)
 De la misma forma, bajo el mismo término se le llama la evolución de las tecnologías grid o tecnologías en malla, donde se facilitan capacidades de supercomputación en modo servicio, correspondientes a un pasado no muy lejano y las cuales aún se relacionan en determinados ámbitos [1]. 
 El avance de la computación en la nube empezó por medio de grandes empresas de servicios de internet como lo son Google y Amazon, los mismos construyeron  su propia infraestructura. A partir de ese momento surgió una arquitectura, un sistema de recursos divididos de manera horizontal, introducidos como servicios virtualizados de TI (tecnologías de información) escalados colosalmente y manejados como como recursos agrupados y configurados continuamente. El arquetipo de esta arquitectura tiene como origen o cimiento en “Las granjas de servidores”, estas eran similares en su arquitectura al procesamiento en red (grid), sin embargo, mientras que las redes se utilizan para aplicaciones de procesamiento técnico con un acoplamiento más bien débil, la nube por otra parte orientó sus aplicaciones a los servicios de Internet. Aunque el empleo de este modelo es reciente, la idea no es nueva ya que se ha discutido en el medio desde hace algunos años con distintos nombres como: “utility computing”, computación en demanda, computación elástica, o “grid computing” [2].
