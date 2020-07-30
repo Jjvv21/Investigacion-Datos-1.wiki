@@ -24,4 +24,4 @@ Conociendo tres de los modelos de despliegue que poseen un enfoque mayor sobre e
 • Independencia de dispositivos, lo que permite a los usuarios acceder a los sistemas en diferentes hardware. 
 La computación en nube puede verse como un conjunto de servicios, los cuales se presentan como una Arquitectura de Computación en Nube en Capas [7], como ilustra la figura. 
 #
-https://github.com/Jjvv21/Investigacion-Datos-1/blob/master/Cloud.jpg
+![](https://github.com/Jjvv21/Investigacion-Datos-1/blob/master/Cloud.jpg)
